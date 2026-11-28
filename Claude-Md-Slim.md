@@ -5,6 +5,8 @@ The `claude-md-slim` plugin: audits bloated `CLAUDE.md` files and restructures t
 ## Where it lives
 
 * `plugins/claude-md-slim/skills/claude-md-slim/SKILL.md`
+* `references/common-knowledge.md` (deletion criteria) and `references/extraction-targets.md` (mechanics of each destination), cited from `SKILL.md`.
+* `scripts/scan.py`: per-section line counts, flags sections over 30 lines and checks the 200-line audit threshold; run on the target and again on the slimmed result.
 
 ## What it does
 

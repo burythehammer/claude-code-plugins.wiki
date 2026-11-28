@@ -38,4 +38,4 @@ Full list with code in [Migration Gotchas](Migration-Gotchas); full type mapping
 
 ## Conventions
 
-Build is verified iteratively with `go build ./...` then `go vet ./...` (Phase 7). Tests are **provided as a command** for the user to run (`go test ./internal/<package>/... -v | tee test-output.log`); the skill does not run tests itself.
+Build is verified iteratively with `go build ./...` then `go vet ./...` (Phase 7). Tests are **provided as a command** for the user to run (`go test ./internal/<package>/... -v 2>&1 | tee test-output.log`); the skill does not run tests itself.

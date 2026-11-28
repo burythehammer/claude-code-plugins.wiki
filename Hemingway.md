@@ -5,6 +5,7 @@ The `hemingway` plugin: a rigorous copy-editing skill inspired by Hemingway's pr
 ## Where it lives
 
 * `plugins/hemingway/skills/hemingway/SKILL.md`
+* `modes/`: one file per mode (`product-marketing.md`, `technical-spec.md`, `technical-blog.md`, `seo-blog.md`, `de-slop.md`), read only when its trigger phrase matches.
 
 ## What it does
 

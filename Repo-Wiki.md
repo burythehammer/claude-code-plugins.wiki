@@ -1,6 +1,6 @@
 The `repo-wiki` skill: maintains structured per-project wikis on a chosen backend: Outline (via its MCP server), GitHub or Forgejo (both as a git wiki).
 
-> **Status note (2026-11-19):** this repo's own wiki is the GitHub wiki, built by `repo-wiki init` on the GitHub backend.
+> **Status note (2026-11-19):** this repo's own wiki is the GitHub wiki, built by `repo-wiki init` on the GitHub backend. It is now maintained as the repo's `tfuk-specflow` knowledge base (see `docs/agents/knowledge-base.md`), not by `repo-wiki`.
 
 ## What it is
 

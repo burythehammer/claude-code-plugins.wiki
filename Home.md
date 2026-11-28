@@ -6,6 +6,12 @@ Code, branches, PRs, issues and this wiki all live on GitHub (`burythehammer/cla
 
 > This wiki moved to GitHub on 2026-11-19, having earlier moved from Outline to a self-hosted Forgejo wiki. Both earlier copies are frozen.
 
+## Start here
+
+* `GLOSSARY.md` (repo root): the domain vocabulary.
+* `docs/adr/`: architecture decision records.
+* Research findings: `docs/agents/conventions.md` names `docs/research`, but the repo holds none yet.
+
 ## Plugins
 
 * [Marketplace and Packaging](Marketplace-and-Packaging): how `marketplace.json` → `plugin.json` → `SKILL.md` wire together; install and local-dev commands; how to add a plugin.

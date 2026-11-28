@@ -12,7 +12,9 @@ The repo has **no build system, compiled code or test suite**; every artifact is
 | `plugins/<name>/skills/<skill>/references/` | Supporting docs cited from `SKILL.md`; **not** auto-loaded, `SKILL.md` must point at them |
 | `CLAUDE.md` | Repo guidance for Claude Code |
 | `README.md` | Human-facing overview + install instructions |
-| `docs/agents/` | Tracker, triage-label and domain conventions for agent skills |
+| `docs/agents/` | Agent-skill conventions: issue tracker, triage labels, code host, commit/branch/PR conventions, domain docs, knowledge base |
+| `GLOSSARY.md` | Domain vocabulary |
+| `docs/adr/` | Architecture decision records |
 
 ## Where things live
 

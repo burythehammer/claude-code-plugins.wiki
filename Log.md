@@ -11,3 +11,9 @@ Append-only changelog. One row per change. Format `| YYYY-MM-DD | TYPE | Summary
 | 2026-11-18 | changed | Wiki migrated from Outline to a self-hosted Forgejo wiki, with the issue tracker moved there too (code, branches and PRs stayed on GitHub). The Outline copy was frozen and pointed at the new wiki. |
 | 2026-11-18 | added | Pages for `claude-md-slim` and `hemingway` (plugins added 2026-07/08, previously undocumented here), written from `README.md`. Marketplace page now lists all four plugins. |
 | 2026-11-19 | changed | Wiki and issue tracker moved to GitHub, so code, issues and wiki share one home and the wiki is public. Pages renamed to git-wiki names and relative links; `repo-wiki` now supports Outline, GitHub and Forgejo, so its page and the schema page were corrected. The Forgejo copy is archived. |
+| 2026-11-28 | fixed | lint, **stale**: Marketplace and Packaging listed `repo-wiki` at v0.2.0; the 0.2.1 release bumped it. |
+| 2026-11-28 | fixed | lint, **stale**: Repo Wiki's status note said `repo-wiki` maintains this wiki; it is now the repo's `tfuk-specflow` knowledge base. |
+| 2026-11-28 | fixed | lint, **incomplete**: Terraform Migration's test command dropped `2>&1`, so stderr would miss the log; now matches Phase 8. |
+| 2026-11-28 | fixed | lint, **incomplete**: Claude Md Slim and Hemingway listed only `SKILL.md`; added their `references/`, `scripts/scan.py` and `modes/` files. |
+| 2026-11-28 | fixed | lint, **incomplete**: Schema's file map described `docs/agents/` as tracker/labels/domain only and omitted `GLOSSARY.md` and `docs/adr/`. |
+| 2026-11-28 | fixed | lint, relink: Home gained a `## Start here` list pointing at `GLOSSARY.md`, `docs/adr/` and the (empty) research location, which it lacked. |

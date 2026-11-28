@@ -16,7 +16,7 @@ A **plugin marketplace**: a Git repo whose `.claude-plugin/marketplace.json` ind
 ## Plugins registered
 
 * **terraform-migration** v0.1.0 (category `development`) → `./plugins/terraform-migration`
-* **repo-wiki** v0.2.0 (category `documentation`) → `./plugins/repo-wiki`
+* **repo-wiki** v0.2.1 (category `documentation`) → `./plugins/repo-wiki`
 * **claude-md-slim** v0.1.0 (category `development`) → `./plugins/claude-md-slim`
 * **hemingway** v0.1.0 (category `writing`) → `./plugins/hemingway`
 
