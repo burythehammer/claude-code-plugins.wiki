@@ -17,3 +17,5 @@ Append-only changelog. One row per change. Format `| YYYY-MM-DD | TYPE | Summary
 | 2026-11-28 | fixed | lint, **incomplete**: Claude Md Slim and Hemingway listed only `SKILL.md`; added their `references/`, `scripts/scan.py` and `modes/` files. |
 | 2026-11-28 | fixed | lint, **incomplete**: Schema's file map described `docs/agents/` as tracker/labels/domain only and omitted `GLOSSARY.md` and `docs/adr/`. |
 | 2026-11-28 | fixed | lint, relink: Home gained a `## Start here` list pointing at `GLOSSARY.md`, `docs/adr/` and the (empty) research location, which it lacked. |
+| 2026-11-28 | changed | enrich Claude Md Slim: added workflow rules, gotchas (zero-token `@imports`, security never deleted, hooks never written, glob timing) and `scan.py` quirks (child sections, mixed fences, token estimate), read from `SKILL.md` and the script. |
+| 2026-11-28 | changed | enrich Hemingway: added thresholds, output shape, the standard/specialised mode split and gotchas (one mode per request, exact triggers, estimated stats). |
