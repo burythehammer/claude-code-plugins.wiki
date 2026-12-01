@@ -19,6 +19,7 @@ A **plugin marketplace**: a Git repo whose `.claude-plugin/marketplace.json` ind
 * **repo-wiki** v0.2.1 (category `documentation`) → `./plugins/repo-wiki`
 * **claude-md-slim** v0.1.0 (category `development`) → `./plugins/claude-md-slim`
 * **hemingway** v0.1.0 (category `writing`) → `./plugins/hemingway`
+* **openspec-corpus** v0.1.0 (category `documentation`) → `./plugins/openspec-corpus`
 
 ## Wiring
 
@@ -48,3 +49,5 @@ claude --plugin-dir ./plugins/terraform-migration
 * The marketplace `name` (`burythehammer-claude-code-plugins`) is the **install namespace**, distinct from the GitHub slug `burythehammer/claude-code-plugins` used in `/plugin marketplace add`.
 * Every plugin sets `plugin.json` `repository` to `https://github.com/burythehammer/claude-code-plugins` and shares one repo.
 * Licence: MIT.
+* **A local-directory marketplace reads the checkout as it stands.** After a merge, pull `main` and run `/plugin marketplace update burythehammer-claude-code-plugins` before `/plugin install`, or the new plugin is "not found in marketplace".
+* **`claude plugin validate .` fails on the name `claude-md-slim`**: names starting `claude-` are reserved. The marketplace still loads and installs; the rename to `memory-slim` is tracked as #42.

@@ -1,4 +1,4 @@
-A Claude Code **plugin marketplace**: Markdown skills loaded at runtime, with no build system, compiled code or test suite. Four plugins live here: `terraform-migration`, `repo-wiki`, `claude-md-slim` and `hemingway`.
+A Claude Code **plugin marketplace**: Markdown skills loaded at runtime, with no build system, compiled code or test suite. Five plugins live here: `terraform-migration`, `repo-wiki`, `claude-md-slim`, `hemingway` and `openspec-corpus`.
 
 Code, branches, PRs, issues and this wiki all live on GitHub (`burythehammer/claude-code-plugins`).
 
@@ -19,6 +19,7 @@ Code, branches, PRs, issues and this wiki all live on GitHub (`burythehammer/cla
 * [Repo Wiki](Repo-Wiki): the `repo-wiki` skill (`init`/`sync`/`lint`/`enrich`/`search` over an Outline, GitHub or Forgejo wiki).
 * [Claude Md Slim](Claude-Md-Slim): audit and slim down bloated `CLAUDE.md` files.
 * [Hemingway](Hemingway): copy-editing for clarity, directness and economy of words.
+* [Openspec Corpus](Openspec-Corpus): document what an existing app does today as OpenSpec capability specs.
 
 ## Meta
 
@@ -32,5 +33,6 @@ Code, branches, PRs, issues and this wiki all live on GitHub (`burythehammer/cla
 * [Repo Wiki](Repo-Wiki)
 * [Claude Md Slim](Claude-Md-Slim)
 * [Hemingway](Hemingway)
+* [Openspec Corpus](Openspec-Corpus)
 * [Schema](Schema)
 * [Log](Log)

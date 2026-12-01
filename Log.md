@@ -19,3 +19,4 @@ Append-only changelog. One row per change. Format `| YYYY-MM-DD | TYPE | Summary
 | 2026-11-28 | fixed | lint, relink: Home gained a `## Start here` list pointing at `GLOSSARY.md`, `docs/adr/` and the (empty) research location, which it lacked. |
 | 2026-11-28 | changed | enrich Claude Md Slim: added workflow rules, gotchas (zero-token `@imports`, security never deleted, hooks never written, glob timing) and `scan.py` quirks (child sections, mixed fences, token estimate), read from `SKILL.md` and the script. |
 | 2026-11-28 | changed | enrich Hemingway: added thresholds, output shape, the standard/specialised mode split and gotchas (one mode per request, exact triggers, estimated stats). |
+| 2026-12-01 | added | sync: new Openspec Corpus page for the `openspec-corpus` plugin (#39), linked from Home; packaging page lists it and gains gotchas on refreshing a local marketplace after a pull and the reserved `claude-` name failing validate (63fcf9f) |
